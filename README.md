@@ -55,7 +55,7 @@ CareerPilot AI is a hackathon MVP that helps students and early-career users und
 
    ```toml
    GROQ_API_KEY = "your_api_key_here"
-   GROQ_MODEL = "llama-3.3-70b-versatile"
+   GROQ_MODEL = "openai/gpt-oss-120b"
    ```
 
 4. Redeploy and test the public URL.
